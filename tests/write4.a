@@ -1,0 +1,28 @@
+
+
+b:int = 12;
+
+notMain : (a:int, b:int, c:int, d:int, e:int, f:int, g:int, h:int, k:int) ->int {
+	return (a + b + c + d + e + f + g + h + k);
+}
+
+main : () -> int {
+	a:int;
+	a = 3;
+
+	toconsole(b);
+
+	while(a <= 50){
+		toconsole("hello");
+		a++;
+	}
+	toconsole(a);
+	b:int;
+	b = notMain(a,2,3,4,5,6,7,8,12);
+	toconsole(b + 1);
+	c:int = a;
+	fromconsole c;
+	toconsole(c);
+}
+
+

@@ -1,0 +1,24 @@
+fib : (n:int) -> int{
+    if(n <= 2){
+        return 1;
+    }
+
+    return fib(n-1) + fib(n-2);
+}
+
+main: () -> int{
+    a: int;
+    maybe a means fib(30) otherwise fib(35);
+    toconsole(a);
+    b: int = 0;
+    toconsole(b);
+    b++;
+    toconsole("This is b");
+    toconsole(b);
+    toconsole("This is a");
+    toconsole(a);
+
+    c: int = 35/2;
+    toconsole(c);
+    return 0;
+}

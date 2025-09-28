@@ -1,0 +1,33 @@
+[BEGIN GLOBALS]
+b
+notMain
+main
+str_1 "hello"
+str_0 "In not main"
+[END GLOBALS]
+[BEGIN <init> LOCALS]
+[END <init> LOCALS]
+fun_<init>: enter <init>
+lbl_0:      leave <init>
+[BEGIN notMain LOCALS]
+[END notMain LOCALS]
+fun_notMain: enter notMain
+            WRITE str_0
+lbl_1:      leave notMain
+[BEGIN main LOCALS]
+a (local var of 8 bytes)
+tmp0 (tmp var of 8 bytes)
+[END main LOCALS]
+main:       enter main
+            [a] := 3
+lbl_3:      nop
+            [tmp0] := [a] LT64 50
+            IFZ [tmp0] GOTO lbl_4
+            WRITE str_1
+            [a] := [a] ADD64 1
+            goto lbl_3
+lbl_4:      nop
+            WRITE [a]
+            call notMain
+lbl_2:      leave main
+
